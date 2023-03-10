@@ -12,7 +12,7 @@ class BemVindo extends React.Component {
 
   render() {
 
-    return <h1>Olá, {this.props.nome}</h1>;
+    return <h1>Olá, {this.props.no# me}</h1>;
 
   }
 
@@ -32,3 +32,25 @@ Componentes:
 -E importá-lo onde precisamos utilizar;
 
 -Normalmente ficam em uma pasta chamada components;
+
+
+# No VS Code:
+
+1-Dentro da pasta src, criar a pasta components. E dentro desta ultima pasta cria seu arquivo. Quando se trabalha com componentes assim, por convenção, a primeira letra é maiúscula e a próxima tbm, por exemplo: HelloWord.js.
+
+-Criar uma função é declarar um componente, e geralmente é o mesmo nome do arquivo.
+
+function HelloWord (){
+
+}
+
+export default HelloWord;
+
+2- Na pasta App.js (a pasta que renderizará no navegador)
+
+-Importar o HelloWord (import HelloWord from './Components/HelloWorld';)
+
+-No return vc vai "chamar" o Helloword: <HelloWord/>
+
+
+***A ideia principal do componente é reutilizar em quqlquer lugar da aplicação
