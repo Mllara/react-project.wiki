@@ -14,6 +14,8 @@ name: nome atributo que eu vou resgatar/ler
 
 setName: o que eu vou alterar
 
+Na paste Form
+
 import {useState} from 'react'
 
 function Form(){
