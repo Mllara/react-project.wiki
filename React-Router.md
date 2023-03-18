@@ -62,3 +62,8 @@ function App() {
 }
 
 export default App;
+
+
+Para baixar a biblioteca:
+
+npm install react-router-dom
